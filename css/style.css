@@ -1,0 +1,308 @@
+/* ========================================
+   LICORERÍA FAMA - Estilos Personalizados
+   Sistema de Colores Coherente
+   ======================================== */
+
+:root {
+    --fama-gold: #d4af37;
+    --fama-gold-light: #f0d77a;
+    --fama-dark: #1a1a1a;
+    --fama-darker: #0d0d0d;
+    --fama-success: #28a745;
+    --fama-danger: #dc3545;
+    --fama-info: #17a2b8;
+    --fama-muted: #6c757d;
+}
+
+body {
+    background-color: var(--fama-dark);
+    min-height: 100vh;
+}
+
+/* ========== TIPOGRAFÍA ========== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--fama-gold);
+}
+
+.text-gold {
+    color: var(--fama-gold) !important;
+}
+
+.text-gold-light {
+    color: var(--fama-gold-light) !important;
+}
+
+/* ========== NAVBAR ========== */
+
+.navbar-brand img {
+    filter: brightness(1.1);
+}
+
+.nav-link {
+    color: #adb5bd !important;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: var(--fama-gold) !important;
+}
+
+.nav-link.text-warning {
+    color: var(--fama-gold) !important;
+    font-weight: 600;
+}
+
+/* ========== CARDS ========== */
+
+.card {
+    border-radius: 10px;
+}
+
+.card-dark {
+    background-color: var(--fama-darker);
+    border: 1px solid #333;
+}
+
+.card-header {
+    background-color: rgba(212, 175, 55, 0.1);
+    border-bottom: 1px solid #333;
+}
+
+/* ========== BOTONES ========== */
+
+.btn-gold {
+    background-color: var(--fama-gold);
+    color: #000;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-gold:hover {
+    background-color: var(--fama-gold-light);
+    color: #000;
+}
+
+.btn-outline-warning {
+    border-color: var(--fama-gold);
+    color: var(--fama-gold);
+}
+
+.btn-outline-warning:hover {
+    background-color: var(--fama-gold);
+    color: #000;
+}
+
+/* ========== TABLAS - CORREGIDO ========== */
+
+.table-dark-custom {
+    --bs-table-bg: #1e1e1e;
+    --bs-table-striped-bg: #252525;
+    --bs-table-hover-bg: #2a2a2a;
+    --bs-table-color: #ffffff;
+}
+
+/* HEADER - Fondo dorado, texto negro */
+.table-dark-custom>thead>tr>th,
+.table-dark-custom thead th,
+.table> :not(caption)>thead>*>th {
+    background-color: var(--fama-gold) !important;
+    color: #000000 !important;
+    font-weight: 600 !important;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    border-color: #333 !important;
+}
+
+/* BODY - Fondo oscuro, texto BLANCO */
+.table-dark-custom>tbody>tr>td,
+.table-dark-custom tbody td,
+.table> :not(caption)>tbody>*>td,
+.table> :not(caption)>*>* {
+    color: #ffffff !important;
+    border-color: #333 !important;
+}
+
+/* TFOOT */
+.table-dark-custom>tfoot>tr>td,
+.table-dark-custom>tfoot>tr>th {
+    color: #000 !important;
+    background-color: var(--fama-gold) !important;
+}
+
+/* Hover */
+.table-dark-custom>tbody>tr:hover>td {
+    background-color: #2a2a2a !important;
+    color: #ffffff !important;
+}
+
+/* ========== FORMULARIOS ========== */
+
+.form-control-dark {
+    background-color: #2a2a2a;
+    border-color: #444;
+    color: #fff;
+}
+
+.form-control-dark:focus {
+    background-color: #333;
+    border-color: var(--fama-gold);
+    color: #fff;
+    box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+}
+
+.form-control-dark::placeholder {
+    color: #888;
+}
+
+.form-select.form-control-dark {
+    background-color: #2a2a2a;
+    border-color: #444;
+    color: #fff;
+}
+
+.form-label {
+    color: #adb5bd;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* ========== LOGIN ========== */
+
+.login-box {
+    background: rgba(0, 0, 0, 0.85);
+    border: 2px solid var(--fama-gold);
+    border-radius: 15px;
+    max-width: 400px;
+}
+
+/* ========== PRECIOS Y MONTOS ========== */
+
+.precio,
+.monto,
+.text-price {
+    color: var(--fama-success) !important;
+    font-weight: 600;
+}
+
+.text-success {
+    color: var(--fama-success) !important;
+}
+
+/* ========== ALERTAS DE STOCK ========== */
+
+.stock-bajo {
+    color: var(--fama-danger) !important;
+    font-weight: bold;
+}
+
+.stock-ok {
+    color: var(--fama-success) !important;
+}
+
+/* ========== BADGES ========== */
+
+.badge.bg-secondary {
+    background-color: #495057 !important;
+    color: #fff !important;
+}
+
+.badge.bg-danger {
+    background-color: var(--fama-danger) !important;
+}
+
+.badge.bg-primary {
+    background-color: var(--fama-info) !important;
+}
+
+/* ========== AVATAR ========== */
+
+.avatar-nav {
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+    border: 2px solid var(--fama-gold);
+}
+
+/* ========== GRÁFICOS ========== */
+
+.chart-container {
+    background: var(--fama-darker);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+/* ========== MODALES ========== */
+
+.modal-content.bg-dark {
+    border: 1px solid var(--fama-gold);
+}
+
+.modal-header {
+    border-bottom-color: #333 !important;
+}
+
+.modal-header .modal-title {
+    color: var(--fama-gold);
+}
+
+/* ========== ALERTAS ========== */
+
+.alert-success {
+    background-color: rgba(40, 167, 69, 0.2);
+    border-color: var(--fama-success);
+    color: #b8e4c0;
+}
+
+.alert-danger {
+    background-color: rgba(220, 53, 69, 0.2);
+    border-color: var(--fama-danger);
+    color: #f5c6cb;
+}
+
+/* ========== FOOTER ========== */
+
+footer {
+    background-color: var(--fama-darker) !important;
+}
+
+/* ========== DROPDOWN ========== */
+
+.dropdown-menu-dark {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+}
+
+.dropdown-item:hover {
+    background-color: rgba(212, 175, 55, 0.2);
+}
+
+/* ========== UTILIDADES ========== */
+
+.fw-bold {
+    font-weight: 700 !important;
+}
+
+small,
+.small,
+.text-muted {
+    color: var(--fama-muted) !important;
+}
+
+.text-secondary {
+    color: #adb5bd !important;
+}
+
+/* Transiciones suaves */
+a,
+.btn,
+.nav-link,
+.form-control {
+    transition: all 0.2s ease;
+}
